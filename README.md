@@ -4,6 +4,12 @@ AI-powered voice-to-text for people who can't install software on their computer
 
 ---
 
+## What's New in v7.8.1 — built-in cleanup prompt v11 (Wispr Flow-aligned)
+
+- **Cleanup prompt v11 is now the built-in default.** It targets Wispr Flow's Light cleanup behavior: filler and grammar cleanup, real Backtrack handling, no rewording for conciseness, no guessing at misheard words, and formatting only when the intent is clear.
+- The prompt migration version is `11`, so any stored Default override is dropped once on startup and the list shows **Built-in**. Restore returns v11; custom prompts are untouched.
+- The proposed prompt document remains at `dictation-cleanup-prompt-v11.md`.
+
 ## What's New in v7.8.0 — correct warm-mic expiry message
 
 - **Expiry message matches the selected duration.** A 60-minute warm mic now says “Warm mic off after 1 hour” instead of the hardcoded “15 minutes”. 30 minutes says “30 minutes”; 15 says “15 minutes”. The countdown was already correct; only the final status text was wrong.
